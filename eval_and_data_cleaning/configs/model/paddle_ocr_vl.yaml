@@ -1,0 +1,8 @@
+_target_: src.models.vllm_htr_module.VllmHTRModule
+model_name: "PaddlePaddle/PaddleOCR-VL"
+trust_remote_code: true
+gpu_memory_utilization: 0.90
+tensor_parallel_size: 1
+prompt: "Виконай OCR для цього зображення. Твоє завдання — витягнути весь текст дослівно. СУВОРА УМОВА: Надавай ЛИШЕ розпізнаний текст. Не додавай жодних пояснень, вступних слів, коментарів чи завершальних фраз. Якщо тексту немає, поверни порожній рядок."
+sampling_params:
+  max_tokens: 4096

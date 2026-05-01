@@ -1,0 +1,12 @@
+_target_: src.models.vllm_htr_module.VllmHTRModule
+model_name: "google/gemma-3-12b-it"
+prompt: "Прочитай рукописний текст з зображення"
+trust_remote_code: true
+max_model_len: 8192
+gpu_memory_utilization: 0.90
+tensor_parallel_size: 1
+sampling_params:
+  max_tokens: 2048
+  temperature: 0.0
+  top_p: 1.0
+  top_k: -1

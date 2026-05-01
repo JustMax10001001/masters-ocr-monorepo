@@ -1,0 +1,12 @@
+_target_: src.models.vllm_htr_module.VllmHTRModule
+model_name: "lapa-llm/lapa-v0.1.2-instruct"
+prompt: "Виконай OCR для цього зображення. Твоє завдання — витягнути весь текст дослівно. СУВОРА УМОВА: Надавай ЛИШЕ розпізнаний текст. Не додавай жодних пояснень, вступних слів, коментарів чи завершальних фраз. Передавай текст як є, без виправлення помилок. Якщо тексту немає, поверни порожній рядок."
+trust_remote_code: true
+max_model_len: 8192
+gpu_memory_utilization: 0.90
+tensor_parallel_size: 1
+sampling_params:
+  temperature: 0.7
+  max_tokens: 2048
+  top_p: 0.95
+  top_k: 64

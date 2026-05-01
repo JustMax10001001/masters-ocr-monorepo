@@ -1,0 +1,4 @@
+_target_: src.data.test_lysty.HfDataset
+path: JustQuiteMadMax/rukopys-normalized
+split: train
+max_size: 1280

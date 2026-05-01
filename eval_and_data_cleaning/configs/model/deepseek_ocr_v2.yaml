@@ -1,0 +1,7 @@
+_target_: src.models.vllm_htr_module.VllmHTRModule
+model_name: "deepseek-ai/DeepSeek-OCR-2"
+trust_remote_code: true
+gpu_memory_utilization: 0.90
+tensor_parallel_size: 1
+data_parallel_size: 1
+prompt: "Прочитай рукописний текст з зображення"

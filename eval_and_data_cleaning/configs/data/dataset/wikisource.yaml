@@ -1,0 +1,5 @@
+_target_: src.data.test_lysty.HfDataset
+path: JustQuiteMadMax/Wikisource-OCR-uk-clean-expanded
+split: validation
+max_size: 1280
+text_column: Text_Cleaned

@@ -1,0 +1,20 @@
+# @package _global_
+
+defaults:
+  - _self_
+  - data: default
+  - model: lapa
+  - logger: wandb
+  - trainer: cpu
+  - paths: default
+  - extras: default
+  - hydra: default
+
+task_name: "htr_eval"
+
+tags: ["htr", "evaluation", "lysty"]
+
+ckpt_path: null
+
+trainer:
+  precision: "bf16-mixed"

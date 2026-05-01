@@ -1,0 +1,4 @@
+_target_: src.data.test_lysty.HfDataset
+path: lapa-llm/lysty-manual-annotation-subset
+split: validation
+max_size: 1280

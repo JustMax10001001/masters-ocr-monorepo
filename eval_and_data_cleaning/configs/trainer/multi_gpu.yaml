@@ -1,0 +1,9 @@
+# Trainer config for multi-GPU inference using Lightning's dp strategy.
+# This keeps all GPU workers in a single process – ideal for HuggingFace
+# generate() which is driven manually inside HfHTRModule.predict_batch().
+defaults:
+  - default
+
+accelerator: gpu
+devices: -1          # use all available GPUs
+strategy: ddp
