@@ -1,0 +1,14 @@
+# @package _global_
+defaults:
+  - override /model: gemma3_4b
+
+training:
+  run_name: gemma3_4b
+  run_name_suffix: sft
+  gradient_checkpointing: true
+
+model:
+  load_in_4bit: false
+  lora: false
+
+use_unsloth: false

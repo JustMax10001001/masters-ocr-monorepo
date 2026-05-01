@@ -1,0 +1,20 @@
+train_sources:
+  - path: JustQuiteMadMax/ukrainian-handwritten-text-full-pages
+    split: train[:-10%]
+    mode: single
+validation_sources:
+  - path: JustQuiteMadMax/ukrainian-handwritten-text-full-pages
+    split: train[-10%:]
+    mode: single
+
+max_chars: 4096
+
+instructions:
+  - "<image>\nРозпізнай текст на зображенні."
+  - "<image>\nВиконай OCR цього зображення."
+  - "<image>\nЩо написано на цьому зображенні?"
+  - "<image>\nПерепиши текст із зображення."
+  - "<image>\nПрочитай текст на зображенні та надай його у текстовому форматі."
+  - "<image>\nчитай"
+  - "<image>\nWhat's written here?"
+  - "<image>\nOCR:"

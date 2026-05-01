@@ -1,0 +1,10 @@
+defaults:
+  - model: deepseek_ocr2
+  - dataset: default
+  - training: default
+  - lora: default
+  - _self_
+
+seed: 3407   # global RNG seed (random, numpy, torch)
+use_unsloth: false
+fsdp: true

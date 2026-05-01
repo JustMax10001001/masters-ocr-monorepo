@@ -1,0 +1,19 @@
+train_sources:
+  - path: lapa-llm/lysty-manual-annotation-subset
+    split: train
+    mode: single
+
+validation_sources:
+  - path: lapa-llm/lysty-manual-annotation-subset
+    split: validation
+    mode: single
+
+max_chars: 4096
+
+instructions:
+  - "<image>\nРозпізнай текст на цих сторінках листа."
+  - "<image>\nВиконай OCR цього листа."
+  - "<image>\nЩо написано на цих сторінках?"
+  - "<image>\nПерепиши текст із зображень."
+  - "<image>\nПрочитай текст на цих сторінках та надай його у текстовому форматі."
+  - "<image>\nOCR:"

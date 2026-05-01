@@ -1,0 +1,17 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+deepseek_ocr2/
+gemma3_4b/
+deepseek_ocr_lora/
+outputs/
+unsloth_compiled_cache/
+wandb/
+
+# Virtual environments
+.venv

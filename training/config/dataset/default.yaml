@@ -1,0 +1,36 @@
+train_sources:
+  - path: lapa-llm/lysty-manual-annotation-subset
+    split: train
+    mode: single
+  - path: JustQuiteMadMax/Wikisource-OCR-uk-clean-expanded
+    split: train
+    mode: single
+    image_col: image_path
+    text_col: Text_Cleaned
+  - path: JustQuiteMadMax/ukrainian-handwritten-text-full-pages
+    split: train
+    mode: single
+  - path: JustQuiteMadMax/rukopys-normalized
+    split: train
+    mode: single
+
+validation_sources:
+  - path: lapa-llm/lysty-manual-annotation-subset
+    split: validation
+    mode: single
+  - path: JustQuiteMadMax/Wikisource-OCR-uk-clean-expanded
+    split: validation
+    mode: single
+    image_col: image_path
+    text_col: Text_Cleaned
+  
+
+max_chars: 4096
+
+instructions:
+  - "<image>\nРозпізнай текст на цих сторінках листа."
+  - "<image>\nВиконай OCR цього листа."
+  - "<image>\nЩо написано на цих сторінках?"
+  - "<image>\nПерепиши текст із зображень."
+  - "<image>\nПрочитай текст на цих сторінках та надай його у текстовому форматі."
+  - "<image>\nOCR:"

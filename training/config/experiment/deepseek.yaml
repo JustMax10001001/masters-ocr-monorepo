@@ -1,0 +1,6 @@
+# @package _global_
+defaults:
+  - override /model: deepseek_ocr2
+
+training:
+  run_name: deepseek_ocr

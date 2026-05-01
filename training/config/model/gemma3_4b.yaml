@@ -1,0 +1,9 @@
+hf_repo: google/gemma-3-4b-it
+local_dir: ./gemma3_4b
+
+load_in_4bit: false
+trust_remote_code: true
+unsloth_force_compile: false
+use_gradient_checkpointing: true
+max_length: null
+collator_type: hf_processor
